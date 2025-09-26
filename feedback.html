@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinéfolis Cinemas - Feedback</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <div class="logo">Sinéfolis</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="promo.html">Promo</a></li>
+          <li><a href="nowshowing.html">Now Showing</a></li>
+          <li><a href="cinema.html">Cinema</a></li>
+          <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="container feedback">
+      <h1 class="page-title">We'd Love Your Feedback</h1>
+      <p class="feedback-subtitle">Tell about us about your experience</p>
+      
+      <div class="feedback-form-container">
+        <form id="feedbackForm" class="feedback-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email">
+          </div>
+          
+          <div class="form-group">
+            <label>How would you rate your experience?</label>
+            <div class="rating-container">
+              <div class="rating-option">
+                <input type="radio" id="rating5" name="rating" value="5">
+                <label for="rating5">5 - Excellent</label>
+              </div>
+              <div class="rating-option">
+                <input type="radio" id="rating4" name="rating" value="4">
+                <label for="rating4">4 - Good</label>
+              </div>
+              <div class="rating-option">
+                <input type="radio" id="rating3" name="rating" value="3">
+                <label for="rating3">3 - Average</label>
+              </div>
+              <div class="rating-option">
+                <input type="radio" id="rating2" name="rating" value="2">
+                <label for="rating2">2 - Below Average</label>
+              </div>
+              <div class="rating-option">
+                <input type="radio" id="rating1" name="rating" value="1">
+                <label for="rating1">1 - Poor</label>
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="topic">Would you use Sinéfolis in future?</label>
+            <select id="topic" name="topic">
+              <option value="">Please select...</option>
+              <option value="yes">Yes, definitely</option>
+              <option value="maybe">Maybe</option>
+              <option value="no">No</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Your feedback</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your experience"></textarea>
+          </div>
+          
+          <div class="form-group">
+            <button type="submit" class="btn btn-primary btn-submit">Submit Feedback</button>
+          </div>
+        </form>
+        
+        <div class="feedback-image">
+          <img src="/foto/samuel-regan-asante-WuYSPm4XcU0-unsplash.jpg" alt="Customers enjoying cinema">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">Sinéfolis</div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

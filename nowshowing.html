@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinéfolis Cinemas - Now Showing</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <div class="logo">Sinéfolis</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="promo.html">Promo</a></li>
+          <li><a href="nowshowing.html" class="active">Now Showing</a></li>
+          <li><a href="cinema.html">Cinema</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="container page-title"><p class="page-title">Now Showing</p></section>
+    <section class="container movies">
+
+      <div class="search-container">
+        <input type="search" placeholder="Search..." class="search-bar">
+        <i class="fas fa-search search-icon"></i>
+      </div>
+      
+      <div class="movie-grid">
+        <div class="movie-card">
+          <div class="movie-image">
+            <img src="/Sinefolis/foto/horizon.jpg" alt="The Silent Horizon">
+          </div>
+          <div class="movie-content">
+            <h3>The Silent Horizon</h3>
+            <p>In a post-apocalyptic world where sound attracts deadly creatures, a family must navigate survival after a loss that could turn them against humanity.</p>
+              <div class="movie-showtimes">
+                <span class=" btn_time">13:30</span>
+                <span class=" btn_time">16:00</span>
+                <span class=" btn_time">18:45</span>
+              </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-image">
+            <img src="/Sinefolis/foto/parallel.webp" alt="Echoes of Aether">
+          </div>
+          <div class="movie-content">
+            <h3>Echoes of Aether</h3>
+            <p>When residents of a quiet town begin to accidentally swap between parallel timelines—without any way to force a trigger, it all of happens at random.</p>
+            <div class="movie-showtimes">
+                <span class=" btn_time">13:45</span>
+                <span class=" btn_time">15:15</span>
+                <span class=" btn_time">17:40</span>
+                <span class=" btn_time">19:45</span>
+              </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-image">
+            <img src="/Sinefolis/foto/cafe.webp" alt="Café Lune">
+          </div>
+          <div class="movie-content">
+            <h3>Café Lune</h3>
+            <p>A gentle romantic drama set in a small Parisian café, where lives intertwine and fates overlap as customers lurch with every passing day.</p>
+            <div class="movie-showtimes">
+                <span class=" btn_time">12:45</span>
+                <span class=" btn_time">14:15</span>
+                <span class=" btn_time">16:40</span>
+                <span class=" btn_time">18:45</span>
+              </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">Sinéfolis</div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
